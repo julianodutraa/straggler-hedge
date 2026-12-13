@@ -1,0 +1,74 @@
+[
+ {
+  "scenario": "node_stragglers",
+  "lam": 0.75,
+  "estimator": "mc",
+  "copies": 125.03,
+  "copies_won": 9.57,
+  "overhead": 0.0526,
+  "mean_makespan": 98.08
+ },
+ {
+  "scenario": "node_stragglers",
+  "lam": 0.75,
+  "estimator": "stratified",
+  "copies": 104.98,
+  "copies_won": 8.2,
+  "overhead": -0.0028,
+  "mean_makespan": 100.92
+ },
+ {
+  "scenario": "node_stragglers",
+  "lam": 1.5,
+  "estimator": "mc",
+  "copies": 56.23,
+  "copies_won": 7.78,
+  "overhead": -0.0576,
+  "mean_makespan": 104.54
+ },
+ {
+  "scenario": "node_stragglers",
+  "lam": 1.5,
+  "estimator": "stratified",
+  "copies": 45.02,
+  "copies_won": 7.57,
+  "overhead": -0.0697,
+  "mean_makespan": 106.39
+ },
+ {
+  "scenario": "observed_skew",
+  "lam": 0.75,
+  "estimator": "mc",
+  "copies": 29.42,
+  "copies_won": 4.77,
+  "overhead": 0.0312,
+  "mean_makespan": 364.16
+ },
+ {
+  "scenario": "observed_skew",
+  "lam": 0.75,
+  "estimator": "stratified",
+  "copies": 14.32,
+  "copies_won": 2.22,
+  "overhead": -0.0258,
+  "mean_makespan": 393.47
+ },
+ {
+  "scenario": "observed_skew",
+  "lam": 1.5,
+  "estimator": "mc",
+  "copies": 10.08,
+  "copies_won": 2.02,
+  "overhead": -0.0347,
+  "mean_makespan": 399.7
+ },
+ {
+  "scenario": "observed_skew",
+  "lam": 1.5,
+  "estimator": "stratified",
+  "copies": 6.1,
+  "copies_won": 1.82,
+  "overhead": -0.0449,
+  "mean_makespan": 419.51
+ }
+]

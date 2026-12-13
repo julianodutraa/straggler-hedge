@@ -1,0 +1,182 @@
+[
+ {
+  "scenario": "node_stragglers",
+  "a": "model_makespan",
+  "a_param": 0.75,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": -0.0049,
+  "ci95": [
+   -0.0159,
+   0.006
+  ],
+  "a_wins": 50,
+  "b_wins": 39,
+  "ties": 61
+ },
+ {
+  "scenario": "node_stragglers",
+  "a": "model_task",
+  "a_param": 0.1,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": 0.0404,
+  "ci95": [
+   0.0254,
+   0.0553
+  ],
+  "a_wins": 27,
+  "b_wins": 68,
+  "ties": 55
+ },
+ {
+  "scenario": "node_stragglers",
+  "a": "size_normalized",
+  "a_param": 1.1,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": 0.0704,
+  "ci95": [
+   0.0549,
+   0.0872
+  ],
+  "a_wins": 0,
+  "b_wins": 75,
+  "ties": 75
+ },
+ {
+  "scenario": "observed_skew",
+  "a": "model_makespan",
+  "a_param": 0.5,
+  "b": "spark",
+  "b_param": 4.0,
+  "mean_rel_diff": 0.0621,
+  "ci95": [
+   0.0446,
+   0.081
+  ],
+  "a_wins": 2,
+  "b_wins": 60,
+  "ties": 88
+ },
+ {
+  "scenario": "observed_skew",
+  "a": "model_task",
+  "a_param": 0.1,
+  "b": "spark",
+  "b_param": 4.0,
+  "mean_rel_diff": 0.0916,
+  "ci95": [
+   0.065,
+   0.1205
+  ],
+  "a_wins": 3,
+  "b_wins": 64,
+  "ties": 83
+ },
+ {
+  "scenario": "observed_skew",
+  "a": "size_normalized",
+  "a_param": 1.1,
+  "b": "spark",
+  "b_param": 4.0,
+  "mean_rel_diff": 0.0992,
+  "ci95": [
+   0.0706,
+   0.1304
+  ],
+  "a_wins": 3,
+  "b_wins": 66,
+  "ties": 81
+ },
+ {
+  "scenario": "hidden_skew",
+  "a": "model_makespan",
+  "a_param": 1.5,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": 0.0038,
+  "ci95": [
+   -0.001,
+   0.0093
+  ],
+  "a_wins": 30,
+  "b_wins": 29,
+  "ties": 91
+ },
+ {
+  "scenario": "hidden_skew",
+  "a": "model_task",
+  "a_param": 0.1,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": -0.0009,
+  "ci95": [
+   -0.006,
+   0.0046
+  ],
+  "a_wins": 38,
+  "b_wins": 25,
+  "ties": 87
+ },
+ {
+  "scenario": "hidden_skew",
+  "a": "size_normalized",
+  "a_param": 1.1,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": 0.0109,
+  "ci95": [
+   0.0066,
+   0.0158
+  ],
+  "a_wins": 0,
+  "b_wins": 32,
+  "ties": 118
+ },
+ {
+  "scenario": "straggler_shift",
+  "a": "model_makespan",
+  "a_param": 0.75,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": -0.0212,
+  "ci95": [
+   -0.0282,
+   -0.0144
+  ],
+  "a_wins": 65,
+  "b_wins": 15,
+  "ties": 70
+ },
+ {
+  "scenario": "straggler_shift",
+  "a": "model_task",
+  "a_param": 0.1,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": -0.0017,
+  "ci95": [
+   -0.0113,
+   0.0086
+  ],
+  "a_wins": 55,
+  "b_wins": 32,
+  "ties": 63
+ },
+ {
+  "scenario": "straggler_shift",
+  "a": "size_normalized",
+  "a_param": 1.1,
+  "b": "spark",
+  "b_param": 1.1,
+  "mean_rel_diff": 0.0241,
+  "ci95": [
+   0.015,
+   0.0345
+  ],
+  "a_wins": 0,
+  "b_wins": 36,
+  "ties": 114
+ }
+]
